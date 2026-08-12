@@ -1,0 +1,168 @@
+===================================
+Linux Security Audit Report
+Generated: Wed Aug 12 10:20:52 AM EDT 2026
+===================================
+
+[System Information]
+kali
+Linux kali 6.18.12+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.18.12-1kali1 (2026-02-25) x86_64 GNU/Linux
+
+[User Accounts]
+nobody
+kali
+
+[SUID Files]
+/var/lib/docker/overlay2/33480c15cc607b7af6475dfb29bf1e65897f4bba287f1e8d0fbbb33050a3a61d/diff/bin/mount
+/var/lib/docker/overlay2/33480c15cc607b7af6475dfb29bf1e65897f4bba287f1e8d0fbbb33050a3a61d/diff/bin/umount
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/bin/su
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/bin/mount
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/bin/umount
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/bin/newgrp
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/bin/gpasswd
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/bin/chsh
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/bin/passwd
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/bin/chfn
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/bin/su
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/bin/ping6
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/bin/mount
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/bin/umount
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/bin/ping
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/usr/bin/newgrp
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/usr/bin/gpasswd
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/usr/bin/chsh
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/usr/bin/passwd
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/usr/bin/chfn
+/usr/lib/openssh/ssh-keysign
+/usr/lib/chromium/chrome-sandbox
+/usr/lib/dbus-1.0/dbus-daemon-launch-helper
+/usr/lib/xorg/Xorg.wrap
+/usr/lib/mysql/plugin/auth_pam_tool_dir/auth_pam_tool
+/usr/bin/kismet_cap_hak5_wifi_coconut
+/usr/bin/kismet_cap_rz_killerbee
+/usr/bin/su
+/usr/bin/kismet_cap_ubertooth_one
+/usr/bin/mount
+/usr/bin/umount
+/usr/bin/fusermount3
+/usr/bin/kismet_cap_ti_cc_2531
+/usr/bin/pkexec
+/usr/bin/kismet_cap_nrf_52840
+/usr/bin/rsh-redone-rsh
+/usr/bin/sudo
+/usr/bin/newgrp
+/usr/bin/kismet_cap_nrf_51822
+/usr/bin/kismet_cap_linux_bluetooth
+/usr/bin/ntfs-3g
+/usr/bin/gpasswd
+/usr/bin/kismet_cap_nrf_mousejack
+/usr/bin/kismet_cap_nxp_kw41z
+/usr/bin/chsh
+/usr/bin/rsh-redone-rlogin
+/usr/bin/passwd
+/usr/bin/kismet_cap_ti_cc_2540
+/usr/bin/chfn
+/usr/bin/kismet_cap_linux_wifi
+/usr/sbin/mount.nfs
+/usr/sbin/pppd
+/usr/sbin/mount.cifs
+
+[SGID Files]
+/var/lib/docker/overlay2/33480c15cc607b7af6475dfb29bf1e65897f4bba287f1e8d0fbbb33050a3a61d/diff/usr/bin/wall
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/bin/chage
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/bin/expiry
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/usr/sbin/unix_chkpwd
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/sbin/unix_chkpwd
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/usr/bin/wall
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/usr/bin/chage
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/usr/bin/expiry
+/usr/lib/xorg/Xorg.wrap
+/usr/bin/chage
+/usr/bin/ssh-agent
+/usr/bin/expiry
+/usr/bin/crontab
+/usr/bin/plocate
+/usr/bin/dotlockfile
+/usr/sbin/unix_chkpwd
+
+[World Writable Directories]
+/run/screen
+/run/lock
+/tmp
+/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-colord.service-V5Q91J/tmp
+/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-upower.service-V7GRZK/tmp
+/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-ModemManager.service-AUvSAL/tmp
+/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-systemd-logind.service-Usq4oU/tmp
+/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-polkit.service-h30IzM/tmp
+/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-haveged.service-gDkRuF/tmp
+/tmp/.font-unix
+/tmp/.XIM-unix
+/tmp/.ICE-unix
+/tmp/.X11-unix
+/var/lib/docker/overlay2/de91295439da6268149b03ef0e13ac3f23a1d55c477171a2a234ab7bc0f5153e/diff/tmp
+/var/lib/docker/overlay2/de91295439da6268149b03ef0e13ac3f23a1d55c477171a2a234ab7bc0f5153e/diff/var/lib/php/sessions
+/var/lib/docker/overlay2/cbe6060217c2eb99b7f88617595e1972ae3331212d9967838ce35e4881482298/diff/tmp
+/var/lib/docker/overlay2/33480c15cc607b7af6475dfb29bf1e65897f4bba287f1e8d0fbbb33050a3a61d/diff/run/lock
+/var/lib/docker/overlay2/33480c15cc607b7af6475dfb29bf1e65897f4bba287f1e8d0fbbb33050a3a61d/diff/tmp
+/var/lib/docker/overlay2/33480c15cc607b7af6475dfb29bf1e65897f4bba287f1e8d0fbbb33050a3a61d/diff/var/lib/php/sessions
+/var/lib/docker/overlay2/73054ac6ccc7124a750bb4b14e1637621d3c89d585cfc13cc9e87fded8621c91/diff/tmp
+/var/lib/docker/overlay2/73054ac6ccc7124a750bb4b14e1637621d3c89d585cfc13cc9e87fded8621c91/diff/var/lib/php/sessions
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/run/lock
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/tmp
+/var/lib/docker/overlay2/424abc9ba0d502afb92ca972923ffb195731abc92996d27a6f1863dbfd86385c/diff/var/tmp
+/var/lib/docker/overlay2/a347af9b96872ab0bcea32095e4649614e14b19bc0dcd765b60de9e433f0f898/diff/tmp
+/var/lib/docker/overlay2/a347af9b96872ab0bcea32095e4649614e14b19bc0dcd765b60de9e433f0f898/diff/var/lib/php/sessions
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/run/lock
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/tmp
+/var/lib/docker/overlay2/90cd68689dd06e37520fecd475c22d8957768b4038179c95fb12e1850edceea7/diff/var/tmp
+/var/lib/php/sessions
+/var/tmp
+/var/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-colord.service-BCJZY3/tmp
+/var/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-upower.service-3WgWOb/tmp
+/var/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-systemd-logind.service-DYlNVU/tmp
+/var/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-ModemManager.service-XIOD5M/tmp
+/var/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-haveged.service-yCTIUY/tmp
+/var/tmp/systemd-private-025c28fa76954a478601e4b26c9ec16d-polkit.service-7XDNXc/tmp
+/dev/mqueue
+/dev/shm
+
+[Open Ports]
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:Port
+tcp   LISTEN 0      4096       127.0.0.1:41045      0.0.0.0:*   
+
+[Running Services]
+  UNIT                           LOAD   ACTIVE SUB     DESCRIPTION
+  accounts-daemon.service        loaded active running Accounts Service
+  colord.service                 loaded active running Manage, Install and Generate Color Profiles
+  containerd.service             loaded active running containerd container runtime
+  cron.service                   loaded active running Regular background program processing daemon
+  dbus.service                   loaded active running D-Bus System Message Bus
+  docker.service                 loaded active running Docker Application Container Engine
+  getty@tty1.service             loaded active running Getty on tty1
+  haveged.service                loaded active running Entropy Daemon based on the HAVEGE algorithm
+  lightdm.service                loaded active running Light Display Manager
+  ModemManager.service           loaded active running Modem Manager
+  NetworkManager.service         loaded active running Network Manager
+  polkit.service                 loaded active running Authorization Manager
+  rtkit-daemon.service           loaded active running RealtimeKit Scheduling Policy Service
+  systemd-journald.service       loaded active running Journal Service
+  systemd-logind.service         loaded active running User Login Management
+  systemd-udevd.service          loaded active running Rule-based Manager for Device Events and Files
+  systemd-userdbd.service        loaded active running User Database Manager
+  udisks2.service                loaded active running Disk Manager
+  upower.service                 loaded active running Daemon for power management
+  user@1000.service              loaded active running User Manager for UID 1000
+  virtualbox-guest-utils.service loaded active running Virtualbox guest utils
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+21 loaded units listed.
+
+[Security Recommendations]
+- Review SUID files
+- Remove unnecessary services
+- Restrict world-writable directories
+- Monitor open ports
+
+Audit Completed Successfully
