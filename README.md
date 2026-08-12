@@ -67,8 +67,10 @@ The tool generates a report containing:
 Example:
 
 ===================================
+
 Linux Security Audit Report
 Generated: Tue Aug 12 2026
+
 ===================================
 
 [System Information]
