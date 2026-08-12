@@ -1,4 +1,4 @@
-<img width="1910" height="136" alt="Screenshot 2026-08-12 194437" src="https://github.com/user-attachments/assets/d98aa262-b903-4550-b949-9234d9bc5af4" /># Linux Security Audit Tool
+# Linux Security Audit Tool
 
 ## Overview
 
@@ -92,20 +92,20 @@ Generated: Tue Aug 12 2026
 
 ## Screenshots
 
-### Audit Tool Execution
+# Audit Tool Execution
 
 <img width="1910" height="136" alt="Screenshot 2026-08-12 194437" src="https://github.com/user-attachments/assets/b10bb02a-fc95-4ae1-b1a1-7d6bce5f92f8" />
 
 
 `screenshots/audit_execution.png`
 
-### Generated Audit Report
+# Generated Audit Report
 
 <img width="1904" height="955" alt="Screenshot 2026-08-12 194604" src="https://github.com/user-attachments/assets/966c5acd-419c-43fe-9f33-06a04a16de8c" />
 
 `screenshots/report_output.png`
 
-### Project Structure
+# Project Structure
 
 <img width="1913" height="986" alt="Screenshot 2026-08-12 194523" src="https://github.com/user-attachments/assets/6f01a07b-dc8e-434d-bc65-f6fd86e9b978" />
 
